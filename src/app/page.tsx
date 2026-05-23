@@ -68,7 +68,7 @@ export default function Home() {
             <SmoothReveal direction="up" delay={0.1}>
               <h1 className="font-display-lg-mobile text-display-lg-mobile md:font-display-lg md:text-display-lg text-on-surface leading-tight text-balance">
                 Creating Beautiful &amp; <br />{" "}
-                <span className="text-primary organic-blob bg-primary/10 px-6 py-2 inline-block transform -rotate-2 mt-2">
+                <span className="text-primary organic-blob bg-primary/10 px-4 sm:px-6 py-2 inline-block transform -rotate-2 mt-2">
                   Healthy Smiles
                 </span>
               </h1>

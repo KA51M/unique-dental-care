@@ -70,7 +70,13 @@
 /* Custom Utilities */
 .organic-blob {
   border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
-  animation: morph 8s ease-in-out infinite;
+}
+
+@media (min-width: 1024px) {
+  .organic-blob {
+    animation: morph 12s ease-in-out infinite;
+    will-change: border-radius;
+  }
 }
 
 .glass-panel {
@@ -83,6 +89,8 @@
 
 .spin-slow {
   animation: spin 20s linear infinite;
+  will-change: transform;
+  transform: translate3d(0, 0, 0);
 }
 
 .organic-shape-1 {
@@ -132,16 +140,29 @@ h1, h2, h3, h4, h5, h6 {
 
 .font-display-lg-mobile {
   font-family: var(--font-plus-jakarta-sans), sans-serif;
-  font-size: 40px;
-  line-height: 48px;
+  font-size: 32px;
+  line-height: 40px;
   letter-spacing: -0.02em;
   font-weight: 600;
 }
+@media (min-width: 640px) {
+  .font-display-lg-mobile {
+    font-size: 40px;
+    line-height: 48px;
+  }
+}
+
 .text-display-lg-mobile {
-  font-size: 40px;
-  line-height: 48px;
+  font-size: 32px;
+  line-height: 40px;
   letter-spacing: -0.02em;
   font-weight: 600;
+}
+@media (min-width: 640px) {
+  .text-display-lg-mobile {
+    font-size: 40px;
+    line-height: 48px;
+  }
 }
 
 .font-headline-lg {
@@ -160,16 +181,29 @@ h1, h2, h3, h4, h5, h6 {
 
 .font-headline-lg-mobile {
   font-family: var(--font-plus-jakarta-sans), sans-serif;
-  font-size: 32px;
-  line-height: 40px;
+  font-size: 26px;
+  line-height: 34px;
   letter-spacing: -0.01em;
   font-weight: 600;
 }
+@media (min-width: 640px) {
+  .font-headline-lg-mobile {
+    font-size: 32px;
+    line-height: 40px;
+  }
+}
+
 .text-headline-lg-mobile {
-  font-size: 32px;
-  line-height: 40px;
+  font-size: 26px;
+  line-height: 34px;
   letter-spacing: -0.01em;
   font-weight: 600;
+}
+@media (min-width: 640px) {
+  .text-headline-lg-mobile {
+    font-size: 32px;
+    line-height: 40px;
+  }
 }
 
 .font-headline-md {

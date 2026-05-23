@@ -48,20 +48,20 @@ export default function About() {
                 initial={{ y: 0 }}
                 animate={{ y: [0, -10, 0] }}
                 transition={{ repeat: Infinity, duration: 4, ease: "easeInOut" }}
-                className="absolute -bottom-8 -left-8 md:bottom-10 md:-left-12 glass-panel p-6 rounded-xl w-64 shadow-xl shadow-primary/5"
+                className="absolute bottom-4 left-4 md:bottom-10 md:-left-12 glass-panel p-4 md:p-6 rounded-xl w-56 md:w-64 shadow-xl shadow-primary/5"
               >
-                <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container">
+                <div className="flex items-center gap-3 md:gap-4">
+                  <div className="w-10 h-10 md:w-12 md:h-12 rounded-full bg-primary-container flex items-center justify-center text-on-primary-container shrink-0">
                     <span
-                      className="material-symbols-outlined"
+                      className="material-symbols-outlined text-lg md:text-2xl"
                       style={{ fontVariationSettings: "'FILL' 1" }}
                     >
                       favorite
                     </span>
                   </div>
                   <div>
-                    <p className="font-label-md text-label-md text-on-surface">Patient First</p>
-                    <p className="font-body-md text-body-md text-on-surface-variant text-sm">Comfort &amp; Care</p>
+                    <p className="font-label-md text-xs md:text-sm text-on-surface">Patient First</p>
+                    <p className="font-body-md text-xs md:text-sm text-on-surface-variant">Comfort &amp; Care</p>
                   </div>
                 </div>
               </motion.div>

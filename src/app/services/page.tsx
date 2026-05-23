@@ -219,7 +219,7 @@ export default function Services() {
             </SmoothReveal>
           </div>
 
-          <div className="flex flex-col md:flex-row justify-center items-center -space-y-4 md:space-y-0 md:-space-x-8 px-4">
+          <div className="flex flex-col md:flex-row justify-center items-center space-y-6 md:space-y-0 md:-space-x-8 px-4">
             {cards.map((card, idx) => {
               const delay = idx * 0.1;
               if (card.type === "accent") {
