@@ -1,0 +1,223 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #336b00;
+  --color-on-primary: #ffffff;
+  --color-primary-container: #78c043;
+  --color-on-primary-container: #224b00;
+  --color-secondary: #00629e;
+  --color-on-secondary: #ffffff;
+  --color-secondary-container: #69b6fe;
+  --color-on-secondary-container: #004673;
+  --color-tertiary: #be0d17;
+  --color-on-tertiary: #ffffff;
+  --color-tertiary-container: #ff8e83;
+  --color-on-tertiary-container: #89000a;
+  --color-error: #ba1a1a;
+  --color-on-error: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-on-error-container: #93000a;
+  
+  --color-background: #fbf9f8;
+  --color-on-background: #1b1c1c;
+  --color-surface: #fbf9f8;
+  --color-on-surface: #1b1c1c;
+  
+  --color-surface-variant: #e4e2e1;
+  --color-on-surface-variant: #414939;
+  
+  --color-surface-dim: #dcd9d9;
+  --color-surface-bright: #fbf9f8;
+  
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f6f3f2;
+  --color-surface-container: #f0eded;
+  --color-surface-container-high: #eae7e7;
+  --color-surface-container-highest: #e4e2e1;
+  
+  --color-outline: #717a68;
+  --color-outline-variant: #c1cab4;
+  
+  --color-primary-fixed: #abf772;
+  --color-primary-fixed-dim: #90da59;
+  --color-on-primary-fixed: #0b2000;
+  --color-on-primary-fixed-variant: #255100;
+  
+  --color-secondary-fixed: #cfe5ff;
+  --color-secondary-fixed-dim: #9acbff;
+  --color-on-secondary-fixed: #001d34;
+  --color-on-secondary-fixed-variant: #004a78;
+  
+  --color-tertiary-fixed: #ffdad6;
+  --color-tertiary-fixed-dim: #ffb4ab;
+  --color-on-tertiary-fixed: #410002;
+  --color-on-tertiary-fixed-variant: #93000c;
+
+  --radius-sm: 0.5rem;
+  --radius-default: 1rem;
+  --radius-md: 1.5rem;
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+  --radius-full: 9999px;
+
+  --spacing-margin-desktop: 40px;
+  --spacing-section-padding: 60px;
+  --spacing-gutter: 24px;
+  --spacing-margin-mobile: 16px;
+  --spacing-container-max: 1280px;
+}
+
+/* Custom Utilities */
+.organic-blob {
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%;
+  animation: morph 8s ease-in-out infinite;
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 30px 60px -15px rgba(51, 107, 0, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.spin-slow {
+  animation: spin 20s linear infinite;
+}
+
+.organic-shape-1 {
+  border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%;
+}
+
+.organic-shape-2 {
+  border-radius: 30% 70% 70% 30% / 30% 30% 70% 70%;
+}
+
+@keyframes morph {
+  0%, 100% { border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; }
+  34% { border-radius: 70% 30% 50% 50% / 30% 30% 70% 70%; }
+  67% { border-radius: 100% 60% 60% 100% / 100% 100% 60% 60%; }
+}
+
+@keyframes spin {
+  100% { transform: rotate(360deg); }
+}
+
+/* Base style resets */
+body {
+  background-color: var(--color-background);
+  color: var(--color-on-background);
+  font-family: var(--font-body), sans-serif;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display), sans-serif;
+}
+
+/* Typography Custom Mappings */
+.font-display-lg {
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+  font-size: 64px;
+  line-height: 72px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+.text-display-lg {
+  font-size: 64px;
+  line-height: 72px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.font-display-lg-mobile {
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+.text-display-lg-mobile {
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+}
+
+.font-headline-lg {
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+.text-headline-lg {
+  font-size: 40px;
+  line-height: 48px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+.font-headline-lg-mobile {
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+.text-headline-lg-mobile {
+  font-size: 32px;
+  line-height: 40px;
+  letter-spacing: -0.01em;
+  font-weight: 600;
+}
+
+.font-headline-md {
+  font-family: var(--font-plus-jakarta-sans), sans-serif;
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+}
+.text-headline-md {
+  font-size: 28px;
+  line-height: 36px;
+  font-weight: 500;
+}
+
+.font-body-lg {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 400;
+}
+.text-body-lg {
+  font-size: 18px;
+  line-height: 30px;
+  font-weight: 400;
+}
+
+.font-body-md {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+}
+.text-body-md {
+  font-size: 16px;
+  line-height: 26px;
+  font-weight: 400;
+}
+
+.font-label-md {
+  font-family: var(--font-inter), sans-serif;
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
+.text-label-md {
+  font-size: 14px;
+  line-height: 20px;
+  letter-spacing: 0.05em;
+  font-weight: 600;
+}
